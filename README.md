@@ -33,7 +33,7 @@ To avoid spreading outdated benchmarks and leaky evaluation practices during thi
 
 If you need the **previous version of BuzzBloom** (e.g., for reproducing earlier experiments), please feel free to contact me via email:
 
-📧 **Email**: [heywecome@163.com](mailto:heywecome@163.com)
+📧 **Email**: [heywecome@gmail.com](mailto:heywecome@gmail.com)
 
 I will be glad to send you the archived codebase directly via email. Thank you for your patience, support, and interest in BuzzBloom!
 
@@ -49,4 +49,4 @@ I will be glad to send you the archived codebase directly via email. Thank you f
 
 **发布计划**：全新版本的 BuzzBloom 预计将于 **2027 年春节之前** 正式发布。
 
-**获取历史版本代码**：为避免旧版协议继续带来误导，原仓库内容已暂时下线归档。如果您因复现实验等需要获取**以前版本的 BuzzBloom 代码**，欢迎通过邮件联系我（**[heywecome@163.com](mailto:heywecome@163.com)**），我会直接通过邮件将完整历史代码发送给您。感谢您的理解与关注！
+**获取历史版本代码**：为避免旧版协议继续带来误导，原仓库内容已暂时下线归档。如果您因复现实验等需要获取**以前版本的 BuzzBloom 代码**，欢迎通过邮件联系我（**[heywecome@gmail.com](mailto:heywecome@gmail.com)**），我会直接通过邮件将完整历史代码发送给您。感谢您的理解与关注！
